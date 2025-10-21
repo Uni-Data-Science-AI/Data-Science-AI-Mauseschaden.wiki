@@ -13,7 +13,7 @@
 ***
 
 
-# 2. Schriftliche Ausarbeitung
+# 2. Written report
 
 1. Motivation of the topic, background and goals of the project worked on (especially: why is this topic/question relevant to solve?)
 2. Which data have you used / gathered?
