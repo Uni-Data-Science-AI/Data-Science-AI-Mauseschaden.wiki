@@ -25,6 +25,6 @@ Ziel: Schäden sollen automatisiert bspw. durch Segmentierung oder Object Detect
 
 **Next Steps:**
 * weitere Evaluierung
-* mehr Daten verwenden
+* mehr Daten verwenden (Kriterien für Labelling definieren)
 
 
