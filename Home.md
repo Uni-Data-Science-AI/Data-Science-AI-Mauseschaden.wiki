@@ -5,8 +5,8 @@ Core set of “expected/recommended” methods and tools (for computer vision pr
 
 **Overview of “expected/recommended” methods:**
 1. Collecting images by hand (camera) or from public sources (relevant for option 1 and 2)
-2. Data cleaning and preparation (e.g., cropping, re-scaling, filtering, data augmentation, etc.)
-3. Descriptive data analysis for data exploration & data understanding (e.g., image properties, class distributions, irregularities, outliers, etc.)
+2. Data cleaning and preparation (e.g., cropping, re-scaling, filtering, data augmentation, etc.) 
+3. Descriptive data analysis for data exploration & data understanding (e.g., image properties, class distributions, irregularities, outliers, etc.) -> **Wie relevant für uns?**
 4. Image classification (e.g., binary classification or multi-class classification) based on
 > *Convolutional neural network (CNN) from scratch
 > *Pre-trained CNN via transfer learning (e.g., VGG, ResNet, EfficientNet, etc.)
