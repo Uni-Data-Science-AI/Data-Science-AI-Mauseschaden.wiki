@@ -45,7 +45,66 @@ _**Optional tasks/ further perspectives (for computer vision projects)**_
 
 - Explorative Analyse („Descriptive Data Analysis“)
 - Bildstatistiken: Auflösung, GSD, Helligkeits- und Farbverteilungen.
-- Visuelle Inspektion: Typische Muster vs. Verwechslungsquellen (Lager, Schatten, Fahrspuren).
+- Visuelle Inspektion: Typische Muster vs. Verwechslungsquellen (Lager, Schatten, Fahrspuren)
+
+### 3. Data Preparation
+
+Preprocessing:
+- cropping, re-scaling, filtering, augmentation
+- Orthomosaik → Tiling 2028x2048 px mit Überlappung
+- Normalisierung (Helligkeit, Kontrast), Farb-Korrektur gegen Schatten
+- Rotationen, Flip, Farbvariationen, leichte Perspektivänderungen
+
+Labeling:
+- Annotation in Bounding Boxes
+- Hard-Negative-Examples explizit markieren (?)
+
+ ### 4. Modeling:
+- Object Detection & Image Segmentation
+- Pretrained CNN (ResNet, EfficientNet, VGG) → Transfer Learning.
+- Training from scratch nur, wenn genug Daten vorhanden.
+- YOLOv8/YOLOv11
+- Hyperparameter-Optimierung (z. B. NMS, IoU, LR-Schedule). (?)
+- Hard Negative Mining für Lager/Schatten. (?)
+
+Vergleich:
+- Pretrained vs. From-scratch.
+- YOLO vs. Mask R-CNN.
+- Bounding Box Detektion vs. Pixelgenaue Segmentierung.
+
+### 5. Evaluation:
+
+Explainable AI:
+- Visualisierung von False Positives / False Negatives pro Objektgröße, pro Schlag.
+- Grad-CAM/Score-CAM für Klassifikator-Vorstufe.
+- Visualisierung der Confidence-Heatmaps der Detektoren.
+
+Grundidee:
+
+Ein Modell erkennt Objekte und gibt Bounding Boxes aus.
+Man vergleicht diese mit den tatsächlichen (Ground Truth) Boxen.
+Die Übereinstimmung misst man mit IoU (Intersection over Union):
+
+mAP@0.5 bedeutet, dass eine erkannte Box als korrekt gilt, wenn IoU ≥ 0.5.
+mAP@[0.5:0.95] bedeutet: nicht nur ein einzelner Wert wird benutzt, sondern 10 Schwellenwerte
+0.50, 0.55, 0.60, …, 0.95
+Für jeden dieser IoU-Werte berechnet man die AP und mittelt sie.
+
+Quantitative Bewertung:
+- Detection Performance
+  - mAP@0.5, mAP@[0.5:0.95], Precision, Recall, F1
+  - AP für Small/Medium/Large Objects → wichtig bei kleinen Fraßstellen.
+
+Qualitative Bewertung („Model diagnosis“):
+Systematisches Durchgehen von:
+- Häufige FP-Kategorien: Schattenkante, Lager, Bodenunterschiede.
+- Häufige FN-Kategorien: Zu kleine Objekte, diffuse Muster.
+
+### 6. Deployment:
+- Export Modell
+- Web-Dashboard mit Kartenansicht, Konfidenz-Schieber, Exportfunktion (?) Wird am Freitag erörtert @Khanh
+
+
 
 
 ## Wichtige Termine
