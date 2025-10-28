@@ -36,6 +36,17 @@ _**Optional tasks/ further perspectives (for computer vision projects)**_
 - Stakeholder: Landwirte, Agrarberater, Pflanzenschutzdienste
 - Erfolgskriterien
   - Detection Performance: mAP, Precision/Recall > definierter Schwellen.
+  - Praktische Nutzbarkeit: Verarbeitung eines Schlages innerhalb realistischer Rechenzeit.
+  - Kosten/Nutzen-Überlegung: UAV (Unmanned Aerial Vehicle)-Datenaufnahme vs. Mehrwert durch gezielte Bekämpfung
+- Wird am Freitag nochmal finalisiert durch@Khanh
+
+### 2. Data Understanding
+- Primär: Drohnenflug mit RGB (ggf. zusätzlich Multispektral)
+
+- Explorative Analyse („Descriptive Data Analysis“)
+- Bildstatistiken: Auflösung, GSD, Helligkeits- und Farbverteilungen.
+- Visuelle Inspektion: Typische Muster vs. Verwechslungsquellen (Lager, Schatten, Fahrspuren).
+
 
 ## Wichtige Termine
 Consulting Möglichkeiten: 11.12. / 18.12. / 08.01. / 15.01. / 22.01 ! The consultation sessions are not open by default. If you would like to make an appointment for a session, please contact me two days in advance.
