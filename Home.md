@@ -27,6 +27,12 @@ _**Optional tasks/ further perspectives (for computer vision projects)**_
 * Application of advanced model diagnosis/XAI methods for improved transparency and better acceptance --> highly recommended for model debugging and model improvement
 * Development of an advanced software application for the deployment of the models/results
 
+## Plan:
+<img width="576" height="438" alt="image" src="https://github.com/user-attachments/assets/eb938bf9-58ef-4805-b39d-1ec18ed3e85f" />
+
+### 1. Business Understanding
+- Automatisierte Erkennung und Quantifizierung von durch Nagetiere verursachten Fraßschäden.
+
 ## Wichtige Termine
 Consulting Möglichkeiten: 11.12. / 18.12. / 08.01. / 15.01. / 22.01 ! The consultation sessions are not open by default. If you would like to make an appointment for a session, please contact me two days in advance.
 
