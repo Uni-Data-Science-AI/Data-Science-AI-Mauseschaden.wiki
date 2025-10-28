@@ -32,6 +32,10 @@ _**Optional tasks/ further perspectives (for computer vision projects)**_
 
 ### 1. Business Understanding
 - Automatisierte Erkennung und Quantifizierung von durch Nagetiere verursachten Fraßschäden.
+- Output: Schadenskarte (Bounding Box, Segmentierung), Bericht pro Schlag
+- Stakeholder: Landwirte, Agrarberater, Pflanzenschutzdienste
+- Erfolgskriterien
+  - Detection Performance: mAP, Precision/Recall > definierter Schwellen.
 
 ## Wichtige Termine
 Consulting Möglichkeiten: 11.12. / 18.12. / 08.01. / 15.01. / 22.01 ! The consultation sessions are not open by default. If you would like to make an appointment for a session, please contact me two days in advance.
