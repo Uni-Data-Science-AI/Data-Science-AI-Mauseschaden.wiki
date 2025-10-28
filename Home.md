@@ -85,8 +85,8 @@ Ein Modell erkennt Objekte und gibt Bounding Boxes aus.
 Man vergleicht diese mit den tatsächlichen (Ground Truth) Boxen.
 Die Übereinstimmung misst man mit IoU (Intersection over Union):
 
-mAP@0.5 bedeutet, dass eine erkannte Box als korrekt gilt, wenn IoU ≥ 0.5.
-mAP@[0.5:0.95] bedeutet: nicht nur ein einzelner Wert wird benutzt, sondern 10 Schwellenwerte
+- mAP@0.5 bedeutet, dass eine erkannte Box als korrekt gilt, wenn IoU ≥ 0.5.
+- mAP@[0.5:0.95] bedeutet: nicht nur ein einzelner Wert wird benutzt, sondern 10 Schwellenwerte
 0.50, 0.55, 0.60, …, 0.95
 Für jeden dieser IoU-Werte berechnet man die AP und mittelt sie.
 
