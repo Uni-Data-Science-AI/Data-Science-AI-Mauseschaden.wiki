@@ -32,10 +32,10 @@ _**Optional tasks/ further perspectives (for computer vision projects)**_
 
 ### 1. Business Understanding
 - Automatisierte Erkennung und Quantifizierung von durch Nagetiere verursachten Fraßschäden.
-- Output: Schadenskarte (Bounding Box, Segmentierung), Bericht pro Schlag
+- Output: Schadenskarte (Bounding Box, Segmentierung), Bericht pro Schlag (= ein Stück angebaute Fläche mit selber Kulturpflanze)
 - Stakeholder: Landwirte, Agrarberater, Pflanzenschutzdienste
 - Erfolgskriterien
-  - Detection Performance: mAP, Precision/Recall > definierter Schwellen.
+  - Detection Performance: mAP, Precision/Recall > definierte Schwellen.
   - Praktische Nutzbarkeit: Verarbeitung eines Schlages innerhalb realistischer Rechenzeit.
   - Kosten/Nutzen-Überlegung: UAV (Unmanned Aerial Vehicle)-Datenaufnahme vs. Mehrwert durch gezielte Bekämpfung
 - Wird am Freitag nochmal finalisiert durch@Khanh
