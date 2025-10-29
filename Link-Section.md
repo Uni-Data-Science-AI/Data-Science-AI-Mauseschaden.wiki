@@ -4,4 +4,4 @@ Zotero: [Link](https://www.zotero.org/groups/6275932/data_science__artificial_in
 
 Word: [Report](https://urz365-my.sharepoint.com/:w:/g/personal/qp48reqo_uni-leipzig_de/EbHnH_fdEuZCmPb1fveyBxEBDaNVlK8tfu7Fl_nKpusG7g?e=CRbdQ3)
 
-Powerpoint [text](url) tbd
+Powerpoint [tbd](url) 
