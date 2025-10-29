@@ -70,7 +70,7 @@ Labeling:
 Vergleich:
 - Pretrained vs. From-scratch.
 - YOLO vs. Mask R-CNN.
-- Bounding Box Detektion vs. Pixelgenaue Segmentierung.
+- Bounding Box Detektion vs. Pixelgenaue Segmentierung (❓ **müssen hierfür die Bilder anders gelabelled und aufbereitet werden?)**.
 
 ### 5. Evaluation:
 
