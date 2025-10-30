@@ -52,11 +52,25 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 > * Convolutional neural network (CNN) from scratch 
 > * Pre-trained CNN via transfer learning (e.g., VGG, ResNet, EfficientNet, etc.)
 > Object detection or image segmentation based on existing frameworks/pre-trained models (e.g., Faster R-CNN, Mask R-CNN, etc.)
+
+> optional content:
+> development of:
+>  * Pretrained Models with less parameters (leichtgewichtig, wie resnet50) - Pretrained Models with more parameters (schwergewichtig, wie EfficientNetB7)
+> * Model from scratch (eigene Architektur entwickeln)
+> * Object Detection Model
+> * Segmentation Model
 7. Model Evaluation
 > Predictive performance via standard metrics Qualitative model assessment (e.g., false positives/negatives, application of XAI methods)
 > Model evaluation and model diagnosis
 > Optional tasks/ further perspectives (for computer vision projects)
 > optional: Robustness/Generalization: Domain shift, light/visibility conditions, edge performance; fair splits, no leakage
+
+> optional content: 
+> Systematic comparison of results for different models
+> * One model vs. multiple models (e.g., multi-class vs. binary classifier)
+> * Pre-trained models vs. “from-scratch” models
+> * Complex models vs. simple models
+> * Comparison of object detection / segmentation models
 8. Model Deployment
 9. Praxisrelevanz des Models und Feedback des Landwirts
 > * it's always positive to explain the practical relevant of the model for the real world 
@@ -74,13 +88,6 @@ B.  References
 
 ### 2.3 optional Content
 Zugehörigkeit zu welchen möglichen Kapiteln @khanh?
-
-Systematic comparison of results for different models
-> * One model vs. multiple models (e.g., multi-class vs. binary classifier)
-> * Pre-trained models vs. “from-scratch” models
-> * Complex models vs. simple models
-> * Comparison of object detection / segmentation models
-* Development of an object detector from scratch without pre-trained models
 * Comparison of deep neural networks with methods using manual feature engineering
 * Experimentation with different data preparation approaches (e.g., image subsections, data augmentation, label improvement, etc.) --> highly recommended for model improvement
 * Application of advanced model diagnosis/XAI methods for improved transparency and better acceptance --> highly recommended for model debugging and model improvement
