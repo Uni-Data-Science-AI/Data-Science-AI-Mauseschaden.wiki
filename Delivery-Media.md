@@ -30,7 +30,7 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 
 1. Introduction 
 > Motivation of the topic, background and goals of the project worked on (especially: why is this topic/question relevant to solve?)
-> Which data have you used / gathered?
+> Which data have you used / gathered and how? (briefly)
 2. Business Understanding
 > * Description of the goal and the output of the model
 > * For which Stakeholders 
@@ -43,18 +43,20 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 > * Collecting images by hand (camera) or from public sources (relevant for option 1 and 2)
 > * Descriptive data analysis for data exploration & data understanding (e.g., image properties, class distributions, irregularities, outliers, etc.) 
 > * Intercoder Reliability (Krippendorfs Alpha Kennzahl)
-> * Description of the data processing and implementations; highlight the practical benefits of your approach and for the use case at hand
 5. Data preparation
 > * Data cleaning and preparation (e.g., cropping, re-scaling, filtering, data augmentation, etc.) 
+> * Description of the data processing and implementations; highlight the practical benefits of your approach and for the use case at hand
+> * optional: Measurable impact on data distribution/quality (before and after preparation)
 6. Modeling
 > Image classification (e.g., binary classification or multi-class classification) based on 
 > * Convolutional neural network (CNN) from scratch 
 > * Pre-trained CNN via transfer learning (e.g., VGG, ResNet, EfficientNet, etc.)
 > Object detection or image segmentation based on existing frameworks/pre-trained models (e.g., Faster R-CNN, Mask R-CNN, etc.)
-> Model evaluation and model diagnosis
 7. Model Evaluation
 > Predictive performance via standard metrics Qualitative model assessment (e.g., false positives/negatives, application of XAI methods)
+> Model evaluation and model diagnosis
 > Optional tasks/ further perspectives (for computer vision projects)
+> optional: Robustness/Generalization: Domain shift, light/visibility conditions, edge performance; fair splits, no leakage
 8. Model Deployment
 9. Praxisrelevanz des Models und Feedback des Landwirts
 > * it's always positive to explain the practical relevant of the model for the real world 
