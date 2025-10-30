@@ -83,8 +83,8 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 > The last section of the report: write a paragraph with your explicit contribution to the group work (i.e., focus on coding, wiki etc.)
 > It's fine to write a table and declare which group member has done which practical part of the report or to write lead developer, lead report etc
 
-A.  Declaration of individual contribution & AI Use
-B.  References
+1.  Declaration of individual contribution & AI Use
+2.  References
 
 ### 2.3 optional Content
 Zugehörigkeit zu welchen möglichen Kapiteln @khanh?
