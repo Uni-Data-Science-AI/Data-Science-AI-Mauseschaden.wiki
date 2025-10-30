@@ -1,8 +1,5 @@
-# 1. Documentation and presentation
+# 1. Presentation
 
-* Selection of suitable tools and programming frameworks for the implementation (orientation on exercise parts and recommendations, but not explicitly limited to Python, etc.)
-* Project management to organize all tasks in a systematic manner within the group
-* Meaningful documentation of the results in the form of a written project report (**min. 15, max. 20** pages for “usual” group size, longer series of screenshots and explanations can be organized in an appendix)
 * A preliminary presentation (∼ 12-15 min) should reveal the different ways of experimentation and the challenges the group is facing to have a vivid discussion with all groups (∼ 5-8 min)
 * The final presentation (∼ 12-15 min) should reveal the most promising results, the applied practices to get there, and a lessons learned for an open discussion (∼ 5-8 min)
 * Submission of the project report, presentation files, scripts, visualizations, project files, literature sources, etc. via storage devices (e.g., USB stick, SD card) or file-sharing platforms
@@ -17,7 +14,7 @@
 * Each group must submit one single PDF file via moodle no later than February 6, 2026 (23:55)
 * Pages should have usual margins 2-2,5cm and the text should have at least 11pt in a reasonable font (Arial, Times New Roman Aptos,
 Computer Modern, …)
-* Minimum 15, maximum 20 pages
+* Minimum 15, maximum 20 pages (longer series of screenshots and explanations can be organized in an appendix)
 * Including…
 > * Title-page with the course, group number, full names of the student including the student-ID (=Matrikelnummer), table of contents (everything on one page!)
 
@@ -36,15 +33,16 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 > Which data have you used / gathered?
 2. Business Understanding
 3. Methodik
-> Description of your approach and, if necessary, adjustments of the approach after feedback in the sprint meetings
-> Concepts of your group and for your subtasks
+> * Description of your approach and, if necessary, adjustments of the approach after feedback in the sprint meetings
+> * Selection of suitable tools and programming frameworks for the implementation
+> * Concepts of your group and for your subtasks (Project Management View)
 4. Data Understanding
-> Collecting images by hand (camera) or from public sources (relevant for option 1 and 2)
-> Descriptive data analysis for data exploration & data understanding (e.g., image properties, class distributions, irregularities, outliers, etc.) 
-> Intercoder Reliability (Krippendorfs Alpha Kennzahl)
-> Description of the data processing and implementations; highlight the practical benefits of your approach and for the use case at hand
+> * Collecting images by hand (camera) or from public sources (relevant for option 1 and 2)
+> * Descriptive data analysis for data exploration & data understanding (e.g., image properties, class distributions, irregularities, outliers, etc.) 
+> * Intercoder Reliability (Krippendorfs Alpha Kennzahl)
+> * Description of the data processing and implementations; highlight the practical benefits of your approach and for the use case at hand
 5. Data preparation
-> Data cleaning and preparation (e.g., cropping, re-scaling, filtering, data augmentation, etc.) 
+> * Data cleaning and preparation (e.g., cropping, re-scaling, filtering, data augmentation, etc.) 
 6. Modeling
 > Image classification (e.g., binary classification or multi-class classification) based on 
 > * Convolutional neural network (CNN) from scratch 
