@@ -46,7 +46,10 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 5. Data preparation
 > * Data cleaning and preparation (e.g., cropping, re-scaling, filtering, data augmentation, etc.) 
 > * Description of the data processing and implementations; highlight the practical benefits of your approach and for the use case at hand
-> * optional: Measurable impact on data distribution/quality (before and after preparation)
+
+> * optional: 
+> * Measurable impact on data distribution/quality (before and after preparation)
+> * Experimentation with different data preparation approaches (e.g., image subsections, data augmentation, label improvement, etc.) --> highly recommended for model improvement
 6. Modeling
 > Image classification (e.g., binary classification or multi-class classification) based on 
 > * Convolutional neural network (CNN) from scratch 
@@ -71,7 +74,11 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 > * Pre-trained models vs. “from-scratch” models
 > * Complex models vs. simple models
 > * Comparison of object detection / segmentation models
+> Application of advanced model diagnosis/XAI methods for improved transparency and better acceptance --> highly recommended for model debugging and model improvement
+
 8. Model Deployment
+> * Development of an advanced software application for the deployment of the models/results
+
 9. Praxisrelevanz des Models und Feedback des Landwirts
 > * it's always positive to explain the practical relevant of the model for the real world 
 > * also the feedback of the client is important to show the progress and the chances/problems/changes over the project duration
@@ -85,12 +92,5 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 
 1.  Declaration of individual contribution & AI Use
 2.  References
-
-### 2.3 optional Content
-Zugehörigkeit zu welchen möglichen Kapiteln @khanh?
-* Comparison of deep neural networks with methods using manual feature engineering
-* Experimentation with different data preparation approaches (e.g., image subsections, data augmentation, label improvement, etc.) --> highly recommended for model improvement
-* Application of advanced model diagnosis/XAI methods for improved transparency and better acceptance --> highly recommended for model debugging and model improvement
-* Development of an advanced software application for the deployment of the models/results
 ***
 
