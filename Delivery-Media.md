@@ -7,8 +7,6 @@
 * The final presentation (∼ 12-15 min) should reveal the most promising results, the applied practices to get there, and a lessons learned for an open discussion (∼ 5-8 min)
 * Submission of the project report, presentation files, scripts, visualizations, project files, literature sources, etc. via storage devices (e.g., USB stick, SD card) or file-sharing platforms
 
-[Vorlage](https://intranet.uni-leipzig.de/service/corporate-design/vorlagen/#c196118)
-
 
 ***
 
@@ -22,8 +20,6 @@
 5. Description of the data processing and implementations; highlight the practical benefits of your approach and for the use case at hand
 6. Put emphasis on the focus: what did you achieve beyond the minimal viable project?
 7. The last section of the report: write a paragraph with your explicit contribution to the group work (i.e., focus on coding, wiki etc.)
-
-[Vorlage](https://www.wifa.uni-leipzig.de/institut-fuer-wirtschaftsinformatik/professuren/professur-fuer-anwendungssysteme/studium/https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines)
 
 Each group must submit one single PDF file via moodle no later than February 6, 2026 (23:55)
 * Minimum 15, maximum 20 pages
