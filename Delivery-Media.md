@@ -32,6 +32,9 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 > Motivation of the topic, background and goals of the project worked on (especially: why is this topic/question relevant to solve?)
 > Which data have you used / gathered?
 2. Business Understanding
+> * Description of the goal and the output of the model
+> * For which Stakeholders 
+> * What are the success factors for the model
 3. Methodik
 > * Description of your approach and, if necessary, adjustments of the approach after feedback in the sprint meetings
 > * Selection of suitable tools and programming frameworks for the implementation
@@ -54,6 +57,8 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 > Optional tasks/ further perspectives (for computer vision projects)
 8. Model Deployment
 9. Praxisrelevanz des Models und Feedback des Landwirts
+> * it's always positive to explain the practical relevant of the model for the real world 
+> * also the feedback of the client is important to show the progress and the chances/problems/changes over the project duration
 10. Fazit
 > Put emphasis on the focus: what did you achieve beyond the minimal viable project?
 11. Diskussion
