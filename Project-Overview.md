@@ -28,6 +28,49 @@ Ziel: Schäden sollen automatisiert bspw. durch Segmentierung oder Object Detect
 * weitere Evaluierung
 * mehr Daten verwenden (Kriterien für Labelling definieren)
 
-# Project Timeline
+# Requirements Website
+## 1. Stakeholder
+* junger Landwirt (Hauptnutzer)
+* evtl. Familienmitglieder/Mitarbeiter
+
+## 2. Kontextgrenze
+* Erfassung & Visualisierung landwirt. Felddaten (insbes. Weizen)
+* Import & Verarbeitung von Bildmaterial (u.a. TIFFs aus Drohnen mit RGB)
+* zukünftig: Verbindung zu externen Farmmanagement-System (wie John Deere)
+* Analyse, Datenübersicht & Reporting der Ergebnisse
+
+## 3. Funktionale Anforderungen
+A1. Datenimport
+* Benutzer kann Rohdaten aus Drohnen hochladen ODER eine ganze Map wird hochgeladen
+
+A2. Feldübersicht und Navigation
+* Visualisierung zunächst eines (oder 2?) Feldes als Prototyp
+* erkannte Schäden werden durch eindeutig sichtbare Markierungen (bspw. Icons) angezeigt
+* beim Hovern einer Markierung erscheinen zugehörige GPS-Koordinaten
+* Anzeige der Ausbreitung über die Zeit (vergleich der Anzahl an Schäden sowie Größe)
+
+A3. Metadatenabfrage
+* relevante Metadaten sollten abrufbar sein (Zeitpunkt, Kamera, Koordinaten)
+
+A4. Download der Daten
+* Auswertungen können selektiv heruntergeladen werden
+
+## 4. Nichtfunktionale Anforderungen
+N1. Usability
+* einfache Bedienbarkeit
+* Responsive-Design
+
+N2. Performance
+* Bilder und Auswertungen sollen ohne merkliche Verzögerung geladen werden
+
+N3. Erweiterbarkeit
+* Webanwendung ist so konzipiert, dass bspw. weitere Felder oder zusätzliche Funktionen später einfach integriert werden können
+
+
+
+
+
+
+
 
 
