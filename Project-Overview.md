@@ -48,12 +48,13 @@ A2. Feldübersicht und Navigation
 * erkannte Schäden werden durch eindeutig sichtbare Markierungen (bspw. Icons) angezeigt
 * beim Hovern einer Markierung erscheinen zugehörige GPS-Koordinaten
 * Anzeige der Ausbreitung über die Zeit (vergleich der Anzahl an Schäden sowie Größe)
+* Zudem soll openStreetmap integriert werden, in der er Geodaten eingeben kann
 
 A3. Metadatenabfrage
 * relevante Metadaten sollten abrufbar sein (Zeitpunkt, Kamera, Koordinaten)
 
 A4. Download der Daten
-* Auswertungen können selektiv heruntergeladen werden
+* Auswertungen können selektiv heruntergeladen werden (insbes. die Geodaten)
 
 ## 4. Nichtfunktionale Anforderungen
 N1. Usability
