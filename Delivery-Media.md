@@ -39,18 +39,18 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 > * Description of your approach and, if necessary, adjustments of the approach after feedback in the sprint meetings
 > * Selection of suitable tools and programming frameworks for the implementation
 > * Concepts of your group and for your subtasks (Project Management View)
-4. Data Understanding
+3.1. Data Understanding
 > * Collecting images by hand (camera) or from public sources (relevant for option 1 and 2)
 > * Descriptive data analysis for data exploration & data understanding (e.g., image properties, class distributions, irregularities, outliers, etc.) 
 > * Intercoder Reliability (Krippendorfs Alpha Kennzahl)
-5. Data preparation
+3.2 Data preparation
 > * Data cleaning and preparation (e.g., cropping, re-scaling, filtering, data augmentation, etc.) 
 > * Description of the data processing and implementations; highlight the practical benefits of your approach and for the use case at hand
 
 > * optional: 
 > * Measurable impact on data distribution/quality (before and after preparation)
 > * Experimentation with different data preparation approaches (e.g., image subsections, data augmentation, label improvement, etc.) --> highly recommended for model improvement
-6. Modeling
+3.3. Modeling
 > Image classification (e.g., binary classification or multi-class classification) based on 
 > * Convolutional neural network (CNN) from scratch 
 > * Pre-trained CNN via transfer learning (e.g., VGG, ResNet, EfficientNet, etc.)
@@ -76,7 +76,7 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 > * Comparison of object detection / segmentation models
 > Application of advanced model diagnosis/XAI methods for improved transparency and better acceptance --> highly recommended for model debugging and model improvement
 
-8. Model Deployment
+3.4. Model Deployment
 > * Development of an advanced software application for the deployment of the models/results
 
 9. Praxisrelevanz des Models und Feedback des Landwirts
