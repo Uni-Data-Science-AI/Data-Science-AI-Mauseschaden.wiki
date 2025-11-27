@@ -4,6 +4,8 @@
 - Business Understanding: Warum Behörden als Stakeholder????
 - detailliertere Erklärung zur Bildaufnahme (aus welcher Perspektive, von welcher Höhe etc.)
 - Metadaten der Bilder evtl. auch im Training berücksichtigen
-- Schritt für Schritt erklären - Wie haben wir gelabeled, welche Kriterien für Mäuselöcher, was soll das Modell damit machen?
+- Schritt für Schritt erklären - Wie haben wir gelabeled, was soll das Modell damit machen?
 - Evaluation detaillierter erklären - Welche Metriken verwenden wir? Was erhoffen wir uns? 
 - Paper lesen!!!
+- Methodisches Vorgehen präzise erklären, so dass es für Laien verständlich ist
+- Hopf nochmal das Feedback schriftlich senden lassen(Was soll raus, was rein, Feedback) 
