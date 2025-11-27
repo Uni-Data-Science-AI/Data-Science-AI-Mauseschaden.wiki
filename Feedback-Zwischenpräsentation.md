@@ -9,3 +9,5 @@
 - Paper lesen!!!
 - Methodisches Vorgehen präzise erklären, so dass es für Laien verständlich ist
 - Hopf nochmal das Feedback schriftlich senden lassen(Was soll raus, was rein, Feedback) 
+- Konsultationen mit Hopf einplanen
+
