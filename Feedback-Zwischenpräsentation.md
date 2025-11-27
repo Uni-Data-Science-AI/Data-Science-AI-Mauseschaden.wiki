@@ -11,3 +11,7 @@
 - Hopf nochmal das Feedback schriftlich senden lassen(Was soll raus, was rein, Feedback) 
 - Konsultationen mit Hopf einplanen
 
+- Fokus auf ersten Satz des Vortrags, hier ausdrücken, was wir konkret machen
+- Evaluation mit aufnehmen
+- gleich am Anfang definieren, was wir erreichen wollen
+- "bei 12min Vortrag braucht es keine Agenda Folie"
