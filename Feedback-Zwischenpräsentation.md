@@ -18,4 +18,4 @@
 - gleich am Anfang definieren, was wir erreichen wollen
 - "bei 12min Vortrag braucht es keine Agenda Folie"
 ---
-Gegebenenfalls Effekt von XAI im Projekt und Zeigen/Beweisen, dass wenn Modell mit so gut wie labeler sind, das es trz ein gutes Modell ist --> zb Anteil Labeling Landwirt/Prognose über Kosten-Nutzing oder andere Verbesserungseffekte
+Gegebenenfalls Effekt von XAI im Projekt und Zeigen/Beweisen, dass wenn Modell nur so gut wie labeler sind, das es trz ein gutes Modell ist --> zb Anteil Labeling Landwirt/Prognose über Kosten-Nutzing oder andere Verbesserungseffekte
