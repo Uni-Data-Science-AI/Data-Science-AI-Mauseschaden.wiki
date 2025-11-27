@@ -1,7 +1,9 @@
 - Wie schlimm ist das Ausmaß des Mäuseschadens beim Landwirten?
 - Wie monitoren die Landwirte momentan?
 - Integration in das Farming-System evtl. ansprechen
-- Business Understanding: Warum Behörden als Stakeholder????
+- Business Understanding: Warum Behörden als Stakeholder
+--> Behörden, profitieren von aggregierten Schadensübersichten und Trends, beispielsweise zur Beurteilung der Wirksamkeit gesetzlicher Regulierungen oder ökologischer Auflagen
+
 - detailliertere Erklärung zur Bildaufnahme (aus welcher Perspektive, von welcher Höhe etc.)
 - Metadaten der Bilder evtl. auch im Training berücksichtigen
 - Schritt für Schritt erklären - Wie haben wir gelabeled, was soll das Modell damit machen?
