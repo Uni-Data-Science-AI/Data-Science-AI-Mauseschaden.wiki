@@ -10,7 +10,7 @@
 - Methodisches Vorgehen präzise erklären, so dass es für Laien verständlich ist
 - Hopf nochmal das Feedback schriftlich senden lassen(Was soll raus, was rein, Feedback) 
 - Konsultationen mit Hopf einplanen
-
+---
 - Fokus auf ersten Satz des Vortrags, hier ausdrücken, was wir konkret machen
 - Evaluation mit aufnehmen
 - gleich am Anfang definieren, was wir erreichen wollen
