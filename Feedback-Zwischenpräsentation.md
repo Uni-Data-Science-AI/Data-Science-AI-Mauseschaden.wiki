@@ -1,0 +1,9 @@
+- Wie schlimm ist das Ausmaß des Mäuseschadens beim Landwirten?
+- Wie monitoren die Landwirte momentan?
+- Integration in das Farming-System evtl. ansprechen
+- Business Understanding: Warum Behörden als Stakeholder????
+- detailliertere Erklärung zur Bildaufnahme (aus welcher Perspektive, von welcher Höhe etc.)
+- Metadaten der Bilder evtl. auch im Training berücksichtigen
+- Schritt für Schritt erklären - Wie haben wir gelabeled, was soll das Modell damit machen?
+- Evaluation detaillierter erklären - Welche Metriken verwenden wir? Was erhoffen wir uns? 
+- Paper lesen!!!
