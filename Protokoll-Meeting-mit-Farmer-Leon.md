@@ -1,4 +1,4 @@
-### 28.11.2025 14:00 mit Leon Ransch
+### 28.11.2025 14:00 mit Leon Ranscht
 
 **Allgemein/ Ist-Zustand**
 * Weizen, Gerste, Raps, Zuckerrüben
