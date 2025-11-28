@@ -4,7 +4,7 @@
 * Weizen, Gerste, Raps, Zuckerrüben
 * 800 ha (insgesamt)
 * morgens eine Drohnenrunde mit Hund - 1h (seit einem Jahr, seit einem Monat wöchentlich), aber nur 420ha (da der Rest unterschiedlich verteilt ist)
-* D* > GI hochladen und Vergleich was sich so getan hat
+* DGI hochladen und Vergleich was sich so getan hat
 * Opa macht es mit Jeep
 * jedes einzelne Loch muss begiftet werden 
 * 1/3 des Ertrages kann verloren gehen für Weizen und Gerste (2006)
