@@ -10,7 +10,7 @@
 * 1/3 des Ertrages kann verloren gehen für Weizen und Gerste (2006)
 
 
-**Ziele7Infos von Leon:**
+**Ziele/Infos von Leon:**
 * Zeit sparen
 * brauchen wöchentlichen Report 
 * Fläche ist entscheidend - wie hat sie sich verändert
@@ -27,4 +27,4 @@
 * Wie monitoren die Landwirte momentan?
 
 * detailliertere Erklärung zur Bildaufnahme (aus welcher Perspektive, von welcher Höhe etc.)
-120m Höhe, da sieht er Veränderung mit am besten
+120m Höhe, 5cm Ground sampling, da sieht er Veränderung mit am besten
