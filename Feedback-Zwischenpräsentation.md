@@ -1,5 +1,7 @@
 - Wie schlimm ist das Ausmaß des Mäuseschadens beim Landwirten?
+--> 1/3 Umsatzeinbruch aller Populationsjahre - sonst schwankend
 - Wie monitoren die Landwirte momentan?
+--> laufen selbst händisch ab und per Drohne 1x pro Woche manuell 
 - Integration in das Farming-System evtl. ansprechen
 - Business Understanding: Warum Behörden als Stakeholder
 --> Behörden, profitieren von aggregierten Schadensübersichten und Trends, beispielsweise zur Beurteilung der Wirksamkeit gesetzlicher Regulierungen oder ökologischer Auflagen
