@@ -28,7 +28,6 @@ Ziel: Schäden sollen automatisiert bspw. durch Segmentierung oder Object Detect
 * weitere Evaluierung
 * mehr Daten verwenden (Kriterien für Labelling definieren)
 
-# Requirements Website
 # Anforderungen Website
 
 # **1. Stakeholder**
