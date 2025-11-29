@@ -29,49 +29,126 @@ Ziel: Schäden sollen automatisiert bspw. durch Segmentierung oder Object Detect
 * mehr Daten verwenden (Kriterien für Labelling definieren)
 
 # Requirements Website
-## 1. Stakeholder
-* junger Landwirt (Hauptnutzer)
-* evtl. Familienmitglieder/Mitarbeiter
+# Anforderungen Website
 
-## 2. Kontextgrenze
-* Erfassung & Visualisierung landwirt. Felddaten (insbes. Weizen)
-* Import & Verarbeitung von Bildmaterial (u.a. TIFFs aus Drohnen mit RGB)
-* zukünftig: Verbindung zu externen Farmmanagement-System (wie John Deere)
-* Analyse, Datenübersicht & Reporting der Ergebnisse
+# **1. Stakeholder**
 
-## 3. Funktionale Anforderungen
-A1. Datenimport
-* Benutzer kann Rohdaten aus Drohnen hochladen ODER eine ganze Map wird hochgeladen
+- **SH-01**: Hauptnutzer ist Landwirt *Leon Ranscht*
+- **SH-02**: Weitere Nutzer sind Familienmitglieder oder Mitarbeiter des Betriebs
+- **SH-03**: Systemadministrator (intern, z. B. Projektteam) für Wartung/Model-Updates
 
-A2. Feldübersicht und Navigation
-* Visualisierung zunächst eines (oder 2?) Feldes als Prototyp
-* erkannte Schäden werden durch eindeutig sichtbare Markierungen (bspw. Icons) angezeigt
-* beim Hovern einer Markierung erscheinen zugehörige GPS-Koordinaten
-* Anzeige der Ausbreitung über die Zeit (vergleich der Anzahl an Schäden sowie Größe)
-* Zudem soll openStreetmap integriert werden, in der er Geodaten eingeben kann
+---
 
-A3. Metadatenabfrage
-* relevante Metadaten sollten abrufbar sein (Zeitpunkt, Kamera, Koordinaten)
+# **2. Systemkontext & Schnittstellen**
 
-A4. Download der Daten
-* Auswertungen können selektiv heruntergeladen werden (insbes. die Geodaten)
+- **SC-01**: Das System verarbeitet Bildmaterial (TIFF, JPG, PNG), das durch Drohnen (z. B. DJI) erzeugt wurde
+- **SC-02**: Optionaler Datenabruf über API-Schnittstelle zu DJI oder anderen Farm-Management-Systemen (John Deere)
+- **SC-03**: System erhält Shapes/Geokoordinaten über Metadaten der hochgeladenen Bilder
+- **SC-04**: Ausgabe umfasst Detektion von Mäuseschäden, Metadaten, Koordinaten, Zeitreihen und Statusindikatoren (Ampellogik)
 
-## 4. Nichtfunktionale Anforderungen
-N1. Usability
-* einfache Bedienbarkeit
-* Responsive-Design
+---
 
-N2. Performance
-* Bilder und Auswertungen sollen ohne merkliche Verzögerung geladen werden
+# **3. Funktionale Anforderungen**
 
-N3. Erweiterbarkeit
-* Webanwendung ist so konzipiert, dass bspw. weitere Felder oder zusätzliche Funktionen später einfach integriert werden können
+---
 
+## **3.1 Bildimport**
 
+**REQ-01** Das System MUSS ermöglichen, dass Nutzer Bilddateien manuell hochladen können.
 
+**REQ-02** Das System KANN Bilddateien optional über eine externe API (DJI o. Ä.) abrufen
 
+**REQ-03** Das System MUSS nach dem Upload die Metadaten der Bilddateien extrahieren (Zeitpunkt, GPS-Koordinaten, Format, Auflösung)
 
+**REQ-04** Das System MUSS anhand der GPS-Koordinaten ein Bild eindeutig einem Feld/Schlag zuordnen
 
+**REQ-05** Das System MUSS anhand der Feldzuordnung die zugehörige Kulturpflanze (Weizen, Gerste, Raps, Zuckerrüben) bestimmen
 
+---
 
+## **3.2 Analyseprozess**
 
+**REQ-06** Das System MUSS ermöglichen, dass der Nutzer den Analyseprozess manuell starten kann
+
+**REQ-07** Das System SOLL optional automatisch die Analyse starten, sobald ein Bild vollständig hochgeladen oder importiert wurde
+
+**REQ-08** Das System MUSS die Bildteile mit dem ML-Modell analysieren und Mäuseschäden erkennen
+
+**REQ-09** Das System MUSS die Anzahl der erkannten Schäden pro Bild berechnen
+
+**REQ-10** Das System MUSS die Ergebnisse je Kulturpflanze speichern und zeitlich versionieren
+
+**REQ-11** Das System MUSS die Ergebnisse der Analyse in strukturierten Datensätzen erfassen (z. B. Tabelleneintrag mit Zeitstempel)
+
+---
+
+## **3.3 Dashboard – Landingpage**
+
+**REQ-12** Das Dashboard MUSS eine Landingpage mit vier Kulturpflanzen-Tiles darstellen (Weizen, Gerste, Raps, Zuckerrüben).
+
+**REQ-13** Jedes Tile MUSS mindestens folgende Informationen enthalten:
+
+- **Anzahl der aktuellen Mäuseschäden** (aggregiert über alle zugehörigen Bilder)
+- **Zeitstempel des letzten Bild-Uploads**
+- **Ampelindikator** für den Handlungsbedarf
+
+**REQ-14** Durch Klick auf ein Tile MUSS die Detailseite der jeweiligen Kulturpflanze geöffnet werden
+
+**REQ-15** Auf der Landingpage MUSS ein Bereich existieren, um manuell Bilder für die Analyse hochzuladen
+
+**REQ-16** Der Upload MUSS die Bilder automatisch der korrekten Kulturpflanze zuordnen oder der Nutzer MUSS eine Kulturpflanze auswählen können (abhängig von Metadaten)
+
+---
+
+## **3.4 Detailseite pro Kulturpflanze**
+
+**REQ-17** Das System MUSS alle Analyseergebnisse zu einer Kulturpflanze chronologisch darstellen (z. B. Tabelle oder Verlauf)
+
+**REQ 17.1** Das System MUSS dem Nutzer ermöglichen, einen Konfidenzschwellenwert für die Ausgabe des ML-Modells festzulegen, sodass nur Detektionen angezeigt werden, deren Konfidenzwert den eingestellten Schwellenwert erreicht oder überschreitet
+
+**REQ-18** Die Tabelle MUSS mindestens enthalten:
+
+- Upload-Datum
+- Bild-ID
+- Anzahl erkannter Schäden
+- Schlagnummer/Feldbezeichnung
+- Ampelstatus
+    
+    **REQ-19** Die Detailseite MUSS eine Karten-/Shape-Darstellung anzeigen, in der erkannte Mäuseschäden verortet sind
+    
+    **REQ-20** Shapes mit hohen/mittleren/keinen Ausbreitungen der Schäden MÜSSEN farblich entsprechend der Ampellogik hervorgehoben werden
+    
+    **REQ-21** Shapes mit „rot“ (kritisch) MÜSSEN priorisiert oben angezeigt werden
+    
+    **REQ-22** Der Nutzer SOLL die Möglichkeit haben, einzelne Bilder oder Analysen erneut einzusehen
+    
+
+---
+
+# **4. Business Rules (BR)**
+
+**BR-01** Die Ampellogik basiert auf definierten Schwellenwerten (Toleranzgrenzen), die kulturpflanzenspezifisch sind
+
+(Beispiel – noch festzulegen:
+
+- Rot: > X% Vergrößerung des Schadens q
+- Gelb: X–Y% Vergrößerung des Schadens q
+- Grün: < Y% Vergrößerung des Schadens q
+
+**BR-02** Die Berechnung der Schadensflächen MUSS über Zeit aggregierbar sein, um Veränderungen zu identifizieren
+
+---
+
+# **5. Datenanforderungen**
+
+**DAT-01** Das System MUSS folgende Daten speichern:
+
+- Bilder (oder Referenzen/URLs)
+- Metadaten (GPS, Timestamp, Auflösung)
+- Schlagnummer / Shape-Zuordnung
+- Kulturpflanzenkategorie
+- Analyseergebnisse (Bounding Boxes, Segmente, Flächenangaben)
+- Ampelstatus je Analyse
+- Historie pro Feld/Kulturpflanze
+
+**DAT-02** Die Historie MUSS persistent gespeichert sein, um wöchentliche Reports zu ermöglichen.
