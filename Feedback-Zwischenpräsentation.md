@@ -15,9 +15,31 @@
 - Hopf nochmal das Feedback schriftlich senden lassen(Was soll raus, was rein, Feedback) 
 - Konsultationen mit Hopf einplanen
 ---
+
 - Fokus auf ersten Satz des Vortrags, hier ausdrücken, was wir konkret machen
 - Evaluation mit aufnehmen
 - gleich am Anfang definieren, was wir erreichen wollen
 - "bei 12min Vortrag braucht es keine Agenda Folie"
 ---
 Gegebenenfalls Effekt von XAI im Projekt und Zeigen/Beweisen, dass wenn Modell nur so gut wie labeler sind, das es trz ein gutes Modell ist --> zb Anteil Labeling Landwirt/Prognose über Kosten-Nutzing oder andere Verbesserungseffekte
+
+## Für die anderen Gruppen:
+**Finanz-Bot:**
+- gute Begründung, warum Modelle/Methoden verwendet wurden
+- Folien wurden strak kritisiert, da Schriftart nicht gut, kein "Darkmode" also dunkler Hintergrund mit weißer Schrift
+- Denglisch reduzieren
+- Evaluation - Gütemetriken, was ist die Varianz der Fehler? Statistisch siginifikant?
+- Accuracy ist keine gute Metrik
+- was sind die Vorhersagezeiträume
+
+**Predicition of kWh-consumption**
+- Fokus stärken
+- Ergebnisse einordnen anhand von ähnlichen Papern
+- Dashboard: Alert-Funktionalität einbauen, Ergebnisauswertung
+
+**Filme**
+- starker Einstieg
+-LIME schwächer als SHAP
+- Begründung, warum welche Methode und welche Schwächen haben evtl. auch die Modelle?
+
+
