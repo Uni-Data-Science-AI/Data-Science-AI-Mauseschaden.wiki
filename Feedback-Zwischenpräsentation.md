@@ -42,4 +42,3 @@ Gegebenenfalls Effekt von XAI im Projekt und Zeigen/Beweisen, dass wenn Modell n
 -LIME schwächer als SHAP
 - Begründung, warum welche Methode und welche Schwächen haben evtl. auch die Modelle?
 
-
