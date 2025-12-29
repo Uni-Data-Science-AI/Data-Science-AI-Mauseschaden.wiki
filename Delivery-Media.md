@@ -68,6 +68,21 @@ Kapitelauflistung analog Miro & minimal Requirements vom Prof
 > Optional tasks/ further perspectives (for computer vision projects)
 > optional: Robustness/Generalization: Domain shift, light/visibility conditions, edge performance; fair splits, no leakage
 
+Primäre Modellmetriken
+
+- AP@[0.5:0.95]
+- AP@0.5
+- AP@0.75
+
+Maskenqualität (sekundär)
+- Dice Score
+- Boundary F1
+
+Anwendungsmetriken (Landwirt)
+- Absolute & relative Zählabweichung
+- Absolute & relative Flächenabweichung
+- Area Ratio
+
 > optional content: 
 > Systematic comparison of results for different models
 > * One model vs. multiple models (e.g., multi-class vs. binary classifier)
