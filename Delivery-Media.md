@@ -83,6 +83,9 @@ Anwendungsmetriken (Landwirt)
 - Absolute & relative Flächenabweichung
 - Area Ratio
 
+XAI Vertrauenswürdigkeit
+- 
+
 > optional content: 
 > Systematic comparison of results for different models
 > * One model vs. multiple models (e.g., multi-class vs. binary classifier)
