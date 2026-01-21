@@ -5,3 +5,5 @@ Zotero: [Link](https://www.zotero.org/groups/6275932/data_science__artificial_in
 Word: [Report](https://urz365-my.sharepoint.com/:w:/g/personal/qp48reqo_uni-leipzig_de/EbHnH_fdEuZCmPb1fveyBxEBDaNVlK8tfu7Fl_nKpusG7g?e=CRbdQ3)
 
 Powerpoint - Zwischenpräsi: [Link](https://urz365-my.sharepoint.com/:p:/g/personal/qp48reqo_uni-leipzig_de/ESe9WZj-HvRNmhj1MYLOts4B-N4n1qLZWxSpop0NlsbxkQ?e=aMifEU) 
+
+Powerpoint - Final Präsident: [Link](https://urz365-my.sharepoint.com/:p:/g/personal/qp48reqo_uni-leipzig_de/IQC2rlzw3AvPQoa5_FV-iN_BAaVDuo2NAK_vh-XbcYnHiK4?e=rsbNUB)
