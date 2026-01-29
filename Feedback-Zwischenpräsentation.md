@@ -46,7 +46,9 @@ Gegebenenfalls Effekt von XAI im Projekt und Zeigen/Beweisen, dass wenn Modell n
 
 Feedback Endpräsi andere Gruppen (nur aus Fragen abgeleitet, weil hat kein Feedback danach gegeben:
 
-- Klar machen, für wen ist Output und wo kann für Service-Empfänger Lösung unterstützen bzw welchen Output kriegt er da raus
+- Klar machen, für wen ist Output und wo kann für Service-Empfänger Lösung unterstützen (wofür kann er den nutzen) bzw welchen Output kriegt er da raus 
 - Gütemetrikenvergleich: Auf welche Metriken schauen wir, zur Bestimmung des besten Modells -> Welche Metrik ist für uns die wichtigste um zu sagen, dass das Modell am besten ist und wieso ist das die wichtigste Metrik
 - Kehrseite: Was wäre problematisch an der Nutzung am besten Modell  
+- Welche Parameter wurden gewählt und wieso
+- Immer wieder Frage von Dennis: Welche Daten haben wir genutzt und woher kommen diese Daten
 - 
