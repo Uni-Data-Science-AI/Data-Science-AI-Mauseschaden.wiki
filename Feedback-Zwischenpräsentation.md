@@ -42,3 +42,11 @@ Gegebenenfalls Effekt von XAI im Projekt und Zeigen/Beweisen, dass wenn Modell n
 -LIME schwächer als SHAP
 - Begründung, warum welche Methode und welche Schwächen haben evtl. auch die Modelle?
 
+***
+
+Feedback Endpräsi andere Gruppen (nur aus Fragen abgeleitet, weil hat kein Feedback danach gegeben:
+
+- Klar machen, für wen ist Output und wo kann für Service-Empfänger Lösung unterstützen bzw welchen Output kriegt er da raus
+- Gütemetrikenvergleich: Auf welche Metriken schauen wir, zur Bestimmung des besten Modells -> Welche Metrik ist für uns die wichtigste um zu sagen, dass das Modell am besten ist und wieso ist das die wichtigste Metrik
+- Kehrseite: Was wäre problematisch an der Nutzung am besten Modell  
+- 
