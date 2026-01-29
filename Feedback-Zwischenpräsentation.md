@@ -51,4 +51,5 @@ Feedback Endpräsi andere Gruppen (nur aus Fragen abgeleitet, weil hat kein Feed
 - Kehrseite: Was wäre problematisch an der Nutzung am besten Modell  
 - Welche Parameter wurden gewählt und wieso
 - Immer wieder Frage von Dennis: Welche Daten haben wir genutzt und woher kommen diese Daten
-- 
+- Man muss halt verstehen wovon man redet 
+- Wieso hat man Parameter / Schwellenwerte von x%/0,xx gewählt
