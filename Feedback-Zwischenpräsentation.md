@@ -53,3 +53,6 @@ Feedback Endpräsi andere Gruppen (nur aus Fragen abgeleitet, weil hat kein Feed
 - Immer wieder Frage von Dennis: Welche Daten haben wir genutzt und woher kommen diese Daten
 - Man muss halt verstehen wovon man redet 
 - Wieso hat man Parameter / Schwellenwerte von x%/0,xx gewählt
+- wie wurden Daten aufbereitet 
+- Wieso wurden verschiedene Modelle (bei uns YOLO) gewählt, warum diese Versionen usw. -> Modellentscheidungen basierend auf Referenzierten wie Literatur, Tests, Erfahrungswerten vergleichen (zb YOLO war bei Test besser als ...)
+- 
